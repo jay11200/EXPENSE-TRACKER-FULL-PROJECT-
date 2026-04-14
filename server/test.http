@@ -1,0 +1,32 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Jay",
+  "email": "jay@gmail.com",
+  "password": "123456"
+}
+
+###
+
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "jay@gmail.com",
+  "password": "123456"
+}
+###
+POST http://localhost:5000/api/expense/add
+Content-Type: application/json
+
+{
+  "userId": "69c25246954c94990a91f7fc",
+  "title": "Food",
+  "amount": 200,
+  "category": "Food"
+}
+###
+GET http://localhost:5000/api/expense/69c25246954c94990a91f7fc
+###
+DELETE http://localhost:5000/api/expense/69c25a93162cee3d3ecc5aae
